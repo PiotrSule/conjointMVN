@@ -1,0 +1,15 @@
+Package: conjointMVN
+Type: Package
+Title: Conjoint Summands Generators for Multivariate Normal Random Vectors
+Version: 0.1.0
+Authors@R: person("Piotr", "Sulewski", role = c("aut", "cre"),
+                  email = "piotr.sulewski@upsl.edu.pl",
+                  comment = c(ORCID = "0000-0002-0788-6567"))
+Description: Implements fast multivariate normal pseudo-random number generators based on the generalized conjoint summands methodology (NEW_kD_1 and NEW_kD_2), accelerated via C++ kernels.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports: Rcpp (>= 1.0.0)
+LinkingTo: Rcpp
+Suggests: MASS, mvtnorm, here
+Config/roxygen2/version: 8.1.1

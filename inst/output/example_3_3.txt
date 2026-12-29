@@ -1,0 +1,3 @@
+=== VERIFICATION OF EXAMPLE 3.3 (NEW_3D_2) ===
+Standardized Z_tilde : (0.4322, -0.5171, -0.0049)
+Final realization W  : (5.8645, 9.4829, 14.9803)

@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\caption{Median wall-clock execution time (in ms, over $15$ runs) for generating $N = 10^6$ realizations of a $k$-dimensional normal vector using \texttt{C++} (\texttt{Rcpp}) kernels.}
+\label{tab:speed_benchmark}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Scenario} & $k$ & \texttt{MASS::mvrnorm} & \texttt{mvtnorm} (chol) & $\text{NEW}_k\text{D}_1$ & $\text{NEW}_k\text{D}_2$ \\
+\midrule
+A (Equi) & $3$ & $160.0$ & $190.0$ & $200.0$ & $150.0$ \\
+A (Equi) & $10$ & $670.0$ & $730.0$ & $520.0$ & $430.0$ \\
+A (Equi) & $25$ & $1960.0$ & $2420.0$ & $1230.0$ & $1030.0$ \\
+A (Equi) & $50$ & $4280.0$ & $6150.0$ & $2440.0$ & $2100.0$ \\
+A (Equi) & $100$ & $11450.0$ & $18880.0$ & $4880.0$ & $3980.0$ \\
+\midrule
+B (Het.) & $3$ & $190.0$ & $190.0$ & $200.0$ & $230.0$ \\
+B (Het.) & $10$ & $670.0$ & $740.0$ & $530.0$ & $2060.0$ \\
+B (Het.) & $25$ & $1810.0$ & $2270.0$ & $1360.0$ & $12140.0$ \\
+B (Het.) & $50$ & $4130.0$ & $6080.0$ & $3070.0$ & $2550.0$ \\
+B (Het.) & $100$ & $11200.0$ & $18090.0$ & $7500.0$ & $6520.0$ \\
+\bottomrule
+\end{tabular}
+\end{table}

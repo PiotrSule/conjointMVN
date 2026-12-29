@@ -1,0 +1,13 @@
+=== PORTFOLIO RISK ESTIMATION EXAMPLE (k = 50, N = 10^6) ===
+
+--- STRESS REGIME (Equicorrelated, rho = 0.5) ---
+        Time_ms VaR_99 ES_99
+MASS       4090  3.275 3.754
+NEW_kD1    1340  3.201 3.611
+NEW_kD2    2120  3.267 3.747
+
+--- NORMAL REGIME (Heterogeneous AR(1), rho = 0.7) ---
+        Time_ms VaR_99 ES_99
+MASS       4100  1.514 1.743
+NEW_kD1    1890  1.508 1.732
+NEW_kD2    2530  1.511 1.737

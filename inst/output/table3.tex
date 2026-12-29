@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\caption{Theoretical and empirical moments alongside the sample correlation matrix $\widehat{\mathbf{R}}$ of $\mathbf{W}$ generated via the explicit $\text{NEW}_4\text{D}_1$ equations ($\boldsymbol{\mu} = (1,2,3,4)^\top$, $\boldsymbol{\sigma} = (2,2,2,2)^\top$, $\text{AR}(1)$ with $\tilde{\rho}_{ij} = 0.5^{|i-j|}$, $N = 10^6$ replications).}
+\label{tab:mc_verification_new4d1}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Statistic} & \textbf{Theoretical} & $W_1$ & $W_2$ & $W_3$ & $W_4$ \\
+\midrule
+Mean ($\mu_i$) & $(1,2,3,4)$ & $0.9995$ & $1.9973$ & $2.9975$ & $3.9994$ \\
+Variance ($\sigma_i^2$) & $4.0000$ & $3.9999$ & $3.9970$ & $4.0027$ & $3.9916$ \\
+Skewness & $0.0000$ & $0.0012$ & $0.0004$ & $-0.0013$ & $-0.0013$ \\
+Excess Kurtosis & $-0.1000$ & $-0.1042$ & $-0.0994$ & $-0.0874$ & $-0.0838$ \\
+\midrule
+\multicolumn{6}{l}{\textit{Sample Correlation Matrix $\widehat{\mathbf{R}}$ (Theoretical $\text{AR}(1)$: $0.5^{|i-j|}$)}} \\
+\midrule
+\rule{0pt}{3ex}$W_1$ &  & $1.0000$ & $0.5002$ & $0.2497$ & $0.1250$ \\
+$W_2$ &  & $0.5002$ & $1.0000$ & $0.4990$ & $0.2487$ \\
+$W_3$ &  & $0.2497$ & $0.4990$ & $1.0000$ & $0.4991$ \\
+$W_4$ &  & $0.1250$ & $0.2487$ & $0.4991$ & $1.0000$ \\
+\bottomrule
+\end{tabular}
+\end{table}

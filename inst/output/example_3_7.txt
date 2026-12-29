@@ -1,0 +1,5 @@
+=== STEP-BY-STEP REALIZATION OF EXAMPLE 3.7 (EXPLICIT NEW_4D_2) ===
+Step 1 - Diagonal weights (d1..d4) : (0.6000, 0.6000, 0.7000, 0.8660)
+Step 2 - Conjoint terms (C12..C34) : (-0.3000, 0.2000, 0.1732, 0.2000, -0.1732, 0.2530)
+Step 3 - Standardized Z_tilde      : (0.3732, -0.8732, 0.7930, -0.0934)
+Step 4 - Final realization W       : (10.3732, 18.2536, 30.7930, 39.5329)

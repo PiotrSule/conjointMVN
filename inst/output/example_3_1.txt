@@ -1,0 +1,7 @@
+=== VERIFICATION OF EXAMPLE 3.1 ===
+Block sums (S0, S1, S2, S3) : (3.20, 3.00, 2.70, 3.90)
+Base vector Z_bar_bar       : (0.2000, -0.1000, 1.1000)
+Sample mean Z_bar           : 0.4000
+Weights (alpha, beta)       : (0.6325, 0.5077)
+Standardized Z_tilde        : (0.3296, 0.1398, 0.8988)
+Final realization W         : (10.6592, 20.6992, 30.8988)
